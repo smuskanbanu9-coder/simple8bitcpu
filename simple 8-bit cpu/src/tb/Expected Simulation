@@ -1,0 +1,7 @@
+Address     Data
+0           01    → LDI
+1           05    → Value 5
+2           02    → ADD
+3           03    → Value 3
+4           04    → OUT
+5           FF    → HLT
